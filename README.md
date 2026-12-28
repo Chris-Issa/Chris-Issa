@@ -15,4 +15,4 @@ I'm a software engineer and music producer in Munich, studying Management & Tech
 
 I like to cook, do sports, fly planes in a simulator, and DJ. The long-term goal is an Ironman.
 
-Say hi on [LinkedIn](https://www.linkedin.com/in/chris-issa-wav/), or have a listen at [chrisissa.com](https://chrisissa.com).
+Say hi on [LinkedIn](https://www.linkedin.com/in/chris--issa/), or have a listen at [chrisissa.com](https://chrisissa.com).
