@@ -5,7 +5,7 @@ I'm a software engineer and music producer in Munich, studying Management & Tech
 **What I'm up to**
 
 - Building ALEA, an alarm app for firefighters. There are seven of us. I write code for the app and run its releases.
-- Making software for musicians. One example is Tally, an app that puts together price quotes for clients, because I was tired of doing it by hand.
+- Making software for musicians. [Tally](https://github.com/Chris-Issa/Tally) puts together price quotes for clients, because I was tired of doing it by hand. [MetroTuner](https://github.com/Chris-Issa/MetroTuner) is an instrument tuner.
 
 **Earlier**
 
